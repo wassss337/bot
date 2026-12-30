@@ -1,0 +1,13 @@
+{
+  "serverHost": "apple-smp.mcsh.gg",
+  "serverPort": 25565,
+  "serverVersion": "26.3",
+  "viewDistance": "normal",
+  "bots": [
+    { "label": "bot1", "botUsername": "Steve_AFK" },
+    { "label": "bot2", "botUsername": "Alex_AFK" },
+    { "label": "bot3", "botUsername": "Villager_Bot" },
+    { "label": "bot4", "botUsername": "AFK_Guy" },
+    { "label": "bot5", "botUsername": "Sleepy_Player" }
+  ]
+}
